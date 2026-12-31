@@ -3,7 +3,10 @@ __pycache__/
 .venv/
 venv/
 .env
-modeling/data/processed/
+modeling/data/processed/*
+!modeling/data/processed/.gitkeep
+modeling/models/*.joblib
+modeling/models/metrics.json
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
